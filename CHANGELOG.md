@@ -1,5 +1,21 @@
 # FlayrBooth for Windows
 
+## v2.3.0
+
+### What's New
+
+- **Second-screen slideshows** let you show event photos on a connected TV or monitor while guests keep using the booth. Enable Sharing Station, choose a display, and preview the slideshow before you start broadcasting.
+- **In-app updates** download in the background at startup by default. Once FlayrBooth verifies the installer, choose **Restart & Update** or **Later**. You can also choose **Update now** in Settings.
+
+### Improvements
+
+- FlayrBooth remembers your slideshow display and waits for it to reconnect if it gets unplugged.
+- Updates wait for you to return to the welcome screen before restarting. Choosing **Later** keeps the verified download for when you're ready.
+
+**Upgrading from v2.2.0?** Download and run the Windows installer once to get the new in-app updater.
+
+**SHA-256:** `16f5bbb115790c89893aa786f604b6c5d23a22f15a6f91c7208cff8715d6e023`
+
 ## v2.2.0
 
 ### Improvements
