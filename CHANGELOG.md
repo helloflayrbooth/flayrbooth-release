@@ -1,0 +1,31 @@
+# FlayrBooth for Windows
+
+## v2.1.0
+
+FlayrBooth 2 brings built-in cloud storage, more control over your slideshows and a smoother photo review experience to Windows.
+
+### What's New
+
+- **FlayrBooth Cloud** lets you automatically save photos and videos to FlayrBooth Cloud, Google Drive or both.
+- **Gallery sync** lets you catch up if you turn on Cloud halfway through an event. Choose **Sync now** to upload earlier photos and check recent uploads at a glance.
+- **Online galleries** are easy to share. Copy the event link or choose **Show QR** so guests can open the gallery on their phones.
+- **Custom backgrounds** let you personalize the screen where guests choose a booth mode.
+- **Separate slideshow controls** let you show finished photo strips at the booth while GIFs and boomerangs play on the TV.
+- **Progress indicators** show guests when the booth is taking photos or preparing previews. You can also track progress when copying a gallery.
+- **In-app support reports** let you review a report, add a note and send it directly to support.
+
+### Improvements
+
+- Guests can start reviewing a burst of photos while the remaining previews load, keeping the booth responsive even on older PCs.
+- Uploads run in the background and retry automatically if the connection drops.
+- Canon DSLR live previews and GoPro connections recover more reliably after interruptions.
+- FlayrBooth recognizes more photo paper sizes, centers prints more accurately and uses your saved printer preferences.
+- Fixed issues with transparent backgrounds and GIF processing on older PCs.
+- If an AI portrait takes longer than expected, FlayrBooth checks whether it's ready so you can recover the result.
+- When something goes wrong, guests see what to do next and a reference number they can share with you.
+
+### Before upgrading from v1
+
+Finish any active session and back up your events, photos, templates and settings. Leave time to test your camera and printer before your next event.
+
+**SHA-256:** `817a3204aca05bdc36c0bd91d10179d3e1d07741a35b3b99369e7b872fca1e65`
