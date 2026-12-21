@@ -1,5 +1,19 @@
 # FlayrBooth for Windows
 
+## v2.2.0
+
+### Improvements
+
+- Choose **View release** after checking for updates to download a newer version or check manually if the request fails.
+- The **Check automatically at startup** setting makes it clear when FlayrBooth checks for updates. It stays on by default and remembers your choice.
+
+### Fixes
+
+- The Windows installer and uninstaller now display the FlayrBooth icon. Setup also shows the version being installed.
+- If the release version is unreadable, FlayrBooth reports a failed check instead of saying you're up to date.
+
+**SHA-256:** `1b98f5949666d76fa441d98747b7312cdbff6db3c020c7519181063a89bc6a95`
+
 ## v2.1.0
 
 FlayrBooth 2 brings built-in cloud storage, more control over your slideshows and a smoother photo review experience to Windows.
