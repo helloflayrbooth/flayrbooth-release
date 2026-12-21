@@ -4,14 +4,17 @@ FlayrBooth is a photo booth app for events. Guests can take photos, create GIFs 
 
 ## Download
 
-| Platform | Installer |
+| Platform | Download |
 | --- | --- |
 | Windows (x64) | [Download FlayrBooth 2.1.0 for Windows (.exe)](https://github.com/helloflayrbooth/flayrbooth-release/releases/download/v2.1.0/FlayrBooth-Setup-2.1.0.exe) |
 | macOS | [Download FlayrBooth 1.1.0 for Mac (.dmg)](https://github.com/helloflayrbooth/flayrbooth-release/releases/download/v1.1.0/FlayrBooth-1.1.0.dmg) |
+| Android | [Get FlayrBooth on Google Play](https://play.google.com/store/apps/details?id=com.claavo.flayrbooth.mobile) |
+
+[View all download options](https://flayrbooth.online/download)
 
 **Version 2.1.0 is available for Windows only.** Mac users can continue using 1.1.0.
 
-For a new installation, open the installer for your platform and follow the prompts. The updater handles the other files in [Releases](https://github.com/helloflayrbooth/flayrbooth-release/releases) automatically.
+For a new desktop installation, open the installer for your platform and follow the prompts. The updater handles the other files in [Releases](https://github.com/helloflayrbooth/flayrbooth-release/releases) automatically.
 
 ## Upgrading from 1.1.0 on Windows
 
