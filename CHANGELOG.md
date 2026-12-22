@@ -1,5 +1,21 @@
 # FlayrBooth for Windows
 
+## v2.4.1
+
+### Improvements
+
+- **FlayrBooth Cloud** now shows its own icon in the dashboard and account panel.
+- The lens guide now appears only during the countdown and burst pauses.
+- **Send Debug** reports include print edge and ticket measurements to help support diagnose borderless print issues.
+- The printer calibration test page now has a solid border so unprinted paper is easy to spot.
+
+### Fixes
+
+- Clearing a custom GIF lens cue now works even when event settings cannot be saved, and the selected animation is shown clearly.
+- Guests no longer see the review spinner while thumbnails are generated after a capture or retake.
+
+**SHA-256:** `e7f5bd37b59967122d8e2ab1223ced074f3eb7397bd10ae8ecafd61dbab650d7`
+
 ## v2.4.0
 
 ### Improvements
