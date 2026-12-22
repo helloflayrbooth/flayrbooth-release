@@ -1,5 +1,20 @@
 # FlayrBooth for Windows
 
+## v2.4.0
+
+### Improvements
+
+- **Send Debug** now includes filtered log details by default to help support diagnose problems.
+- FlayrBooth checks printer settings less often while you work.
+
+### Fixes
+
+- Borderless prints now match the full-size preview.
+- Custom GIF lens cues stay centered on the lens marker and scale with the screen.
+- The **Muted** checkbox for the welcome background now appears below the video field.
+
+**SHA-256:** `ca869bf4b3c7193d2f8c8485fe44ddf426c7fa35acb70d0ed37a40a4432b9538`
+
 ## v2.3.0
 
 ### What's New
