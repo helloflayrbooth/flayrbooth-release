@@ -1,5 +1,20 @@
 # FlayrBooth for Windows
 
+## v2.5.0
+
+### What's New
+
+- **Sony, Nikon and Fujifilm cameras** can now be connected over USB tethering alongside Canon. Each camera brand runs in its own helper process.
+- **Manual burst** lets you press the shutter for every photo in a burst. Press Space to fire the shutter from the viewfinder.
+- Photo slots in the print designer can **lock their aspect ratio** while resizing.
+- Choose the number of print copies when printing from the gallery.
+
+### Improvements
+
+- Open the Windows printer properties dialog from the dashboard.
+
+**SHA-256:** `ab4f409143930ee158fdd6d825abecca6b657393807977bab0f9ebd697a2ca44`
+
 ## v2.4.1
 
 ### Improvements
