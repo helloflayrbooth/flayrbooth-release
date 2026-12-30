@@ -1,5 +1,32 @@
 # FlayrBooth for Windows
 
+## v2.5.1
+
+### What's New
+
+- **Photoman** is a new Operator Window tab for multi-camera events. Receive photos from a source folder or built-in FTP, review arrivals, apply event templates or PNG frames, then approve, print and share QR links from one workspace.
+- **Camera settings** let you change ISO, shutter speed, aperture and white balance on a connected DSLR, take a test shot, and save the settings as the event's camera preset.
+- **Choose a layout before capture** — when enabled, pick a print layout before photo mode starts and FlayrBooth takes enough shots to fill it.
+- **Gallery tools**: mark photos as favorites, search by filename or session, filter by date range, sort and group by session, and step through the preview with previous/next.
+- **Print brightness** slider in the printer calibration window adjusts how light or dark prints come out without changing the saved photos.
+
+### Improvements
+
+- Event manager now has search, date filter, sorting and a details panel for editing or duplicating an event.
+- Gallery shows print submission counts and photo details, confirms combined sheets before batch printing, and can share only the selected photos.
+- Confirmation prompts and results now appear as in-app dialogs and toasts.
+- Auto-save on Review saves the session as soon as the review screen opens.
+- Prints are queued one at a time per printer, and auto-print waits for a print already in progress.
+
+### Fixes
+
+- DSLR live view now shows the newest frame instead of stalling when the UI is busy.
+- GoPro preview keeps working while recording, resolves the model name, and warns when the Windows Firewall rule is missing.
+- Printer calibration offsets are no longer rounded away, and the test page is clipped to the inkable area.
+- Print retries use the image that was queued instead of the current review screen.
+
+**SHA-256:** `bed207bb386f049038d3eb885129250b40bc9e7ec50c75c5ba83da9be6993e14`
+
 ## v2.5.0
 
 ### What's New
