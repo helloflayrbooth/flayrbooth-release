@@ -1,5 +1,35 @@
 # FlayrBooth for Windows
 
+## v2.5.3
+
+This hotfix includes the changes from v2.5.2 listed below.
+
+- **Restart to Update** now shows progress while FlayrBooth closes, installs the update and reopens. The PowerShell window stays hidden.
+- Setup retries for up to 30 seconds when files are in use and explains what to do if the update still fails.
+- Setup can repair recognized installations with missing files or registration and keeps a backup of the previous folder.
+
+### What's New
+
+- **Operator window reworked** into 12 destinations and 32 subtabs. Press Ctrl+K to search pages, subtabs and labelled settings, and Ctrl+5 to jump to GoPro. Settings save per event and failed saves keep your edits in the window.
+- **Photoman workflows**: choose Manual Review, Auto Approve or Auto Print before receiving. Auto Print submits copies to the confirmed printers and pauses at a copy limit or on a failed print. New fast-review controls include Follow latest, Advance after review, Quick print single photos, keyboard shortcuts and Trash with undo.
+- **Photoman layout preview** shows the selected design with a sample illustration or your own sample photo before the event starts. Choose separate output folders for originals, layouted photos and Trash.
+- **Offline sharing setup** checks the LAN reservation and firewall rule, can repair them in one click, and recovers when the share server was loopback-only. The share screen now shows the event name, logo, background and the first shared photo.
+
+### Improvements
+
+- GoPro preview recovers after idle or an interrupted connection, and transfer state clears when a download ends.
+- Photoman guides failures with plain instructions for missing folders, full storage and network errors.
+- Photoman share links use a dedicated guest page with the event theme.
+- Feedback dialog redesigned with the new feedback card.
+
+### Fixes
+
+- Cloud uploads no longer reopen a just-completed upload when a new request arrives during a sync.
+- Queued cloud media stays available for later sync even while uploads are switched off.
+- Fixed GoPro preview stalls, Wi-Fi join handling, webcam adapter edge cases and local server LAN/firewall access.
+
+**SHA-256:** `35b3d51b6e5a7d6c6df1d6cc8bce5f10b7bf28eff6372d8327fff3b96cf1249e`
+
 ## v2.5.2
 
 ### What's New
